@@ -53,11 +53,11 @@ Một ứng dụng Android đơn giản được xây dựng bằng nền tảng
 * **Logic:** Điều hướng quay trở về `Screen1`.
 
 ### 3. `Screen3` — Màn hình tính toán ($A + B$)
-* **UI Components:** `TextBox1` (số $A$), `TextBox2` (số $B$), `Button1` (*Giải*), `Label3` (hiển thị Output), `Notifier1` (cảnh báo lỗi), `Button2` (*Quay lại*).
-* **Logic xử lý:**
+- **UI Components:** `TextBox1` (số A), `TextBox2` (số B), `Button1` (Giải), `Label3` (hiển thị Output), `Notifier1` (cảnh báo lỗi), `Button2` (Quay lại).
+- **Logic xử lý:**
   1. Kiểm tra điều kiện `(TextBox1.Text != "") and (TextBox2.Text != "")`.
-  2. Nếu hợp lệ: Thực hiện phép cộng $\text{TextBox1.Text} + \text{TextBox2.Text}$, dùng khối `join` ghép với chuỗi `"Kết quả: "` và cập nhật lên `Label3.Text`.
-  3. Nếu thiếu dữ liệu: Gọi `Notifier1.ShowAlert` với thông báo *"Vui lòng nhập đủ 2 số a và b!"*.
+  2. Nếu hợp lệ: Thực hiện phép cộng `TextBox1.Text + TextBox2.Text` và gán trực tiếp giá trị kết quả lên `Label3.Text`.
+  3. Nếu thiếu dữ liệu: Gọi `Notifier1.ShowAlert` với thông báo `"Vui lòng nhập đủ 2 số a và b !"`.
 
 ---
 
