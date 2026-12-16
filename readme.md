@@ -86,18 +86,9 @@ Một ứng dụng Android đơn giản được xây dựng bằng nền tảng
 
 ---
 
-## 📸 Ảnh chụp màn hình (Screenshots)
+## 📸 Ảnh chụp màn hình các bước thực hiện (Screenshots)
 
-> *Thêm ảnh chụp màn hình ứng dụng thực tế vào thư mục `assets/` của repo và cập nhật đường dẫn bên dưới:*
-
-* `assets/screen1.png` — Giao diện màn hình chính
-* `assets/screen2.png` — Giao diện thông tin tác giả
-* `assets/screen3.png` — Giao diện giải toán & kết quả
-* `assets/blocks.png` — Sơ đồ khối lệnh Blocks
-
----
 
 ## 👤 Tác giả (Author)
 
-* **Tên:** \[Tên của bạn / GitHub Handle\]
-* **GitHub:** `https://github.com/username/simple-math-app`
+* **Tên:** \[Hoàng Trường Phúc / htphuc_dev\]
