@@ -88,7 +88,27 @@ Một ứng dụng Android đơn giản được xây dựng bằng nền tảng
 
 ## 📸 Ảnh chụp màn hình các bước thực hiện (Screenshots)
 
+### Giao diện ứng dụng Android
 
+| Màn hình chính | Thông tin tác giả |
+| :---: | :---: |
+| ![Màn hình chính của ứng dụng](Screenshots/app-home-screen.jpg) | ![Màn hình thông tin tác giả](Screenshots/app-author-screen.jpg) |
+
+| Màn hình nhập liệu và cảnh báo khi bỏ trống | Cộng hai số nguyên: 12 + 8 = 20 |
+| :---: | :---: |
+| ![Màn hình tính toán với cảnh báo nhập thiếu dữ liệu](Screenshots/app-calculator-empty-validation.jpg) | ![Kết quả phép cộng 12 và 8](Screenshots/app-addition-integers-12-plus-8.jpg) |
+
+![Kết quả phép cộng số thập phân](Screenshots/app-addition-decimals.jpg)
+
+### Thiết kế và khối lệnh trong MIT App Inventor
+
+| Designer: Screen1 | Designer: Screen2 | Designer: Screen3 |
+| :---: | :---: | :---: |
+| ![Thiết kế màn hình chính Screen1](Screenshots/editor-screen1-home.png) | ![Thiết kế màn hình tác giả Screen2](Screenshots/editor-screen2-author.png) | ![Thiết kế màn hình tính toán Screen3](Screenshots/editor-screen3-calculator.png) |
+
+| Khối điều hướng từ Screen1 | Khối quay lại từ Screen2 | Khối tính tổng và kiểm tra dữ liệu |
+| :---: | :---: | :---: |
+| ![Khối điều hướng từ Screen1 đến các màn hình khác](Screenshots/blocks-screen1-navigation.png) | ![Khối điều hướng quay lại Screen1 từ Screen2](Screenshots/blocks-screen2-back-navigation.png) | ![Khối tính tổng và cảnh báo khi thiếu dữ liệu](Screenshots/blocks-screen3-calculation-validation.png) |
 ## 👤 Tác giả (Author)
 
 * **Tên:** \[Hoàng Trường Phúc / htphuc_dev\]
